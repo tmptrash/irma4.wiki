@@ -1,6 +1,6 @@
 ## High level overview
 
-This document gives you general overview of irma4 application. It is a virtual particles 2D simulator with a goal of creating Artificial Life simple forms. This is actually fourth ([first](https://github.com/tmptrash/jevo), [second](https://github.com/tmptrash/construct), [third](https://github.com/tmptrash/irma)) attempt to create such simulator, so we have some experience in the area. General idea is very simple: there is a 2D world of atoms. They may join together to create molecules and simple organisms. There are few interactions and atoms types in a system, which give all the variety of forms and complexity in a world.
+This document gives you general overview of irma4 application. It is a virtual particles 2D simulator with a goal of creating Artificial Life simple forms. This is actually fourth ([first](https://github.com/tmptrash/jevo), [second](https://github.com/tmptrash/construct), [third](https://github.com/tmptrash/irma)) attempt to create such simulator, so we have some experience in the area. General idea is very simple: there is a 2D world of atoms (colored pixels). They may join together to create molecules and simple organisms. There are few interactions and atoms types in a system, which give all the variety of forms and complexity in a world. To run such atoms we use special Virtual Machines.
 
 ## Atoms
 
