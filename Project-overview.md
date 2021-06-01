@@ -9,6 +9,8 @@ They are minimal entities in a 2D world and represented by coloured pixels. It's
 
 ## Molecules
 
+Two or more atoms may be joined together to construct a molecule. Visually it looks like a small bitmap of pixels.
+
 ## Atomic Virtual Machines
 
 To run atoms we use many Virtual Machines. One such VM serves one thread. We use green and not system threads to achieve parallelism. One molecule, cell or organism may use many VMs (threads) inside to maintain its life. "Run atom" means run a command, associated with it. For example, the "move" atom moves the entire molecule in some specified direction (eg: up or right).
