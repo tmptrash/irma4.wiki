@@ -1,6 +1,6 @@
 ## High level overview
 
-This document gives you general overview of irma4 application. It is 2D simulator of virtual particles with a goal of creating Artificial Life forms. This is actually fourth ([first](https://github.com/tmptrash/jevo), [second](https://github.com/tmptrash/construct), [third](https://github.com/tmptrash/irma)) attempt to create such simulator, so we have some experience in the area. General idea is very simple: there is a 2D world of atoms (colored pixels). They may join together to create molecules and simple organisms. There are few interactions and atoms types in a system, which give all the variety of forms in a world. To run such atoms we use special Virtual Machines.
+irma4 is 2D simulator of virtual particles with a goal of creating Artificial Life forms. This is actually fourth ([first](https://github.com/tmptrash/jevo), [second](https://github.com/tmptrash/construct), [third](https://github.com/tmptrash/irma)) attempt to create such simulator, so we have some experience in the area. General idea is very simple: there is a 2D world of atoms (colored pixels). They may join together to create molecules and simple organisms. There are few interactions and atoms types, which give all the variety of forms in this virtual world. To run such interactions (we also call it "run atoms") we use special Virtual Machines. Running works very similar to two dimensional [languages](https://esolangs.org/wiki/Befunge). Our VM works in the same way.
 
 ## Atoms
 
