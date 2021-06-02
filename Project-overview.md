@@ -15,7 +15,13 @@ Two or more atoms may be joined together to construct a molecule. Visually it lo
 
 ![molecule](https://drive.google.com/uc?export=download&id=1SiB2V8KvJISzNCL529_dr-R0rWcAlYzL)
 
-The image above represents a molecule, which is consist of few atoms. White squires are atoms and digits inside them - atom types. Arrows are bonds, which keep the shape of the molecule in 2D space. Every atom may have `0` or `8` bonds with its siblings. In addition, every bond is a link to the next atom, which may be run next under VM. You may think about a molecule like a small program, where VM runs atoms one by one in a direction created by bonds.
+The image above represents a molecule, which is consist of few atoms. White squires are atoms and digits inside them - atom types. Arrows are bonds, which keep the shape of the molecule in 2D space. Every atom may have `0` or `8` bonds with its siblings. In addition, every bond is a link to the next atom, which may be run next under VM. You may think about a molecule like a small program, where VM runs atoms one by one in a direction created by bonds. Atoms 0, 1, 2 and 3 may be translated to a small program:
+```
+move
+fix
+if
+job
+```
 
 ## Atomic Virtual Machines
 
