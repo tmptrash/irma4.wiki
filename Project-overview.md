@@ -12,7 +12,10 @@ They are minimal entities in a 2D world and represented by coloured pixels. It's
 ## Molecules
 
 Two or more atoms may be joined together to construct a molecule. Visually it looks like a small bitmap of pixels.
+
 ![molecule](https://drive.google.com/uc?export=download&id=1SiB2V8KvJISzNCL529_dr-R0rWcAlYzL)
+
+The image above represents a molecule, which is consist of few atoms, linked together by bonds. Bonds are invisible, but they keep the shape of the molecule in 2D space. Every atom may have 0 or 8 bonds with its siblings. 
 
 ## Atomic Virtual Machines
 
