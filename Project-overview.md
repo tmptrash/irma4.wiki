@@ -16,6 +16,7 @@ image 1 - 2D world full of atoms
 Two or more atoms may be joined together to construct a molecule. Visually it looks like a small bitmap of pixels on a screen. Typical molecule may look like the image below:
 
 ![molecule](https://drive.google.com/uc?export=download&id=1SiB2V8KvJISzNCL529_dr-R0rWcAlYzL)
+
 image 2 - Simple circle molecule
 
 The image above represents a molecule, which is consists of few atoms. White squires represent atoms and digits inside them - are atom types. Arrows are bonds, which keep the shape of the molecule in 2D space. In addition, every bond is a link to the next atom, which may be run next under VM. One atom may have `0` or `8` bonds with its siblings. You may think about a molecule like a small program, where VM runs atoms one by one in a direction created by bonds. Atoms, represented on the image (`0, 1, 2, 3`) may be translated as small program: `move -> fix -> if -> job -> ...`, ignoring the fact, that their position in a space is important. Why do bonds important? Because they affect moving. If one of the atoms has `0` or `move` type, it means that all other linked atoms will also be moved together.
