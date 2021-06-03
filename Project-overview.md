@@ -8,18 +8,26 @@ This is actually fourth ([first](https://github.com/tmptrash/jevo), [second](htt
 They are minimal entities in a 2D world and represented by colored pixels. There are also black pixels, which mean literally nothing. It's possible to bind them together to obtain [molecules](#Molecules). There are four types of them: `0` - move, `1` - fix\unfix, `2` - if and `3` - job. You may think about atoms as `operators` of a very simple language. The analogs in our world are fundamental [interactions](https://en.wikipedia.org/wiki/Fundamental_interaction). They work in real-time without delays for all particles in a universe. So, in some sense, there is an engine, which runs these interactions. In our application, we call it Atomic Virtual [Machine](#Atomic-Virtual-Machines) or simply `VM`. It does the same thing - runs atoms (their interactions). Let's describe these four types in detail: `0` - means move current and all linked atoms using specific direction (linked atoms constructs a [Molecules](#Molecules)), `1` - means join or split nearest atoms, `2` - means switch to specified (top, right, down,...) atom according to condition and `3` - means create a new instance of VM to start a new thread. These four types are the basis for all physics and matter in a world. Every molecule, cell or organism may be created using them. As a first approximation, it looks very similar to the image below. The big difference is in a form of organisms. They more like simple cells and consist of many atoms and molecules linked together.
 
 ![2D world](https://raw.githubusercontent.com/tmptrash/irma/master/images/irma.png)
+image 1 - 2D world full of atoms
 
 ## Molecules
 
 Two or more atoms may be joined together to construct a molecule. Visually it looks like a small bitmap of pixels on a screen. Typical molecule may look like the image below:
 
 ![molecule](https://drive.google.com/uc?export=download&id=1SiB2V8KvJISzNCL529_dr-R0rWcAlYzL)
+image 2 - Simple circle molecule
 
 The image above represents a molecule, which is consists of few atoms. White squires represent atoms and digits inside them - are atom types. Arrows are bonds, which keep the shape of the molecule in 2D space. In addition, every bond is a link to the next atom, which may be run next under VM. One atom may have `0` or `8` bonds with its siblings. You may think about a molecule like a small program, where VM runs atoms one by one in a direction created by bonds. Atoms, represented on the image (`0, 1, 2, 3`) may be translated as small program: `move -> fix -> if -> job -> ...`, ignoring the fact, that their position in a space is important. Why do bonds important? Because they affect moving. If one of the atoms has `0` or `move` type, it means that all other linked atoms will also be moved together.
 
 ## Atomic Virtual Machines
 
-To run atoms we use many Virtual Machines. One such VM serves one thread. We use green and not system threads to achieve parallelism. One molecule, cell or organism may use many VMs (threads) inside to maintain its life. "Run atom" means run a command, associated with it. For example, the "move" atom moves the entire molecule in some specified direction (eg: up or right).
+Virtual Machine is the heart of the system. It "run atoms" under the hood. This term means do the interactions of the atoms with some delay. Let's take image 2 as an example. VM starts from atom `0` and moves right (because there are no other bonds for the current atom) to `1` one by one until it back to the first atom again. It runs the current atom depending on its type. For type `0` VM moves the entire molecule to one of 8 available directions (direction is embedded into the atom). For type `1`, VM tries to split nearest atoms to obtain energy. All other atoms will be run by VM in the same way.
+
+One such VM serves one thread. We use green and not system threads to achieve parallelism. One molecule, cell or organism may use many VMs (threads) inside to maintain its life. "Run atom" means run a command, associated with it. For example, the "move" atom moves the entire molecule in some specified direction (eg: up or right).
+
+## Energy
+
+Energy is an important part of any living organism. It is stored inside VM.
 
 ## System start
 
