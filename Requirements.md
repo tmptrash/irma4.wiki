@@ -2,7 +2,7 @@
 - Huge amount of Green threads
 - Unlimited scalability to increase world size
 - No central control
-- As simple as possible
+- As simple/small as possible
 - Ability to construct organisms in editor
 - Have a visualizer with zoom as separate module
 - Have a terminal to control the process
