@@ -1,10 +1,15 @@
-- Maximum possible speed
-- Huge amount of Green threads
-- Unlimited scalability to increase world size
+## Functional
+
 - No central control
-- As simple/small as possible
 - Ability to construct organisms in editor
 - Have a visualizer with zoom as separate module
 - Have a terminal to control the process
 - Save/load state
 - Ability to interact with a world (add/remove molecules/atoms, pause/play, get/set atoms info)
+
+## Non functional
+
+- Maximum possible speed
+- Huge amount of Green threads
+- Unlimited scalability to increase world size
+- As simple/small as possible
