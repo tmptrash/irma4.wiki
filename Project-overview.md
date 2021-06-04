@@ -23,7 +23,7 @@ The image above represents a molecule, which is consists of few atoms. White squ
 
 ## Atomic Virtual Machines
 
-Virtual Machine is the heart of the system. It "run atoms" under the hood. This term means do the interactions of the atoms with some delay. Let's take image 2 as an example. VM starts from atom `0` and moves right (because there are no other bonds for the current atom) to `1` one by one until it back to the first atom again. It runs the current atom depending on its type. For type `0` VM moves the entire molecule to one of 8 available directions (direction is embedded into the atom). For type `1`, VM tries to split nearest atoms to obtain energy. All other atoms will be run by VM in the same way.
+Virtual Machine is the heart of the system. It "run atoms" under the hood. This term means do the interactions of the atoms with some delay. Let's take image 2 as an example. VM starts from atom `0` and moves right (because there are no other bonds for the current atom) to `1`, to right-sown to `2` and so on one by one until it back to the first atom again. It runs the current atom depending on its type. For type `0` VM moves the entire molecule to one of 8 available directions (direction is embedded into the atom). For type `1`, VM tries to split nearest atoms to obtain energy. All other atoms will be run by VM in the same way.
 
 One such VM serves one thread. We use green and not system threads to achieve parallelism. One molecule, cell or organism may use many VMs (threads) inside to maintain its life. "Run atom" means run a command, associated with it. For example, the "move" atom moves the entire molecule in some specified direction (eg: up or right).
 
