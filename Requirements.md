@@ -13,3 +13,4 @@
 - Huge amount of Green threads
 - Unlimited scalability to increase world size
 - As simple/small as possible
+- Atoms should run very stable and without errors
