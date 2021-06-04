@@ -25,11 +25,11 @@ The image above represents a molecule, which is consists of few atoms. White squ
 
 Virtual Machine is the heart of the system. It "run atoms" under the hood. This term means do the interactions of the atoms with some delay. Let's take image 2 as an example. VM starts from atom `0` in the top and moves right (because there are no other bonds for the current atom) to `1` and after that to right-down to `2` and so on one by one until it back to the first atom again. Note, that represented molecule is a simple infinite loop. VM runs the current atom depending on its type. For type `0` VM moves the entire molecule to one of 8 available directions (direction is embedded into the atom). For type `1`, VM tries to split nearest atoms to obtain [energy](#Energy). All other atoms will be run in the same way.
 
-One such VM serves one thread. We use green and not system threads to achieve parallelism. One molecule, cell or organism may use many VMs (threads) inside to maintain its life. "Run atom" means run a command, associated with it. For example, the "move" atom moves the entire molecule in some specified direction (eg: up or right).
+One such VM serves one thread. We use green and not system threads to achieve parallelism. One molecule, cell or organism may use many VMs (threads) inside to maintain its life. "Run atom" means run a command, associated with it.
 
 ## Energy
 
-Energy is an important part of any living organism. It is stored inside VM.
+Energy is an important part of any living organism. It is stored inside VM. Every time, when some atom splits its siblings the VM obtained peace of energy. It may be used for running other atoms in the current thread. On the other hand, a "join" atom may glue two nearest atoms together and consume a peace of energy.
 
 ## System start
 
