@@ -7,4 +7,4 @@
 - Have a visualizer with zoom as separate module
 - Have a terminal to control the process
 - Save/load state
-- Ability to interact with a world (add/remove molecules/atoms, pause/play, get atom info)
+- Ability to interact with a world (add/remove molecules/atoms, pause/play, get/set atoms info)
