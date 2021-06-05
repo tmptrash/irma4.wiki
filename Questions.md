@@ -1,0 +1,2 @@
+- How to communicate between atoms?
+- Vision? How?
