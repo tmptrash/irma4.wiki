@@ -3,7 +3,7 @@
 - World
 - No central control. World should be totally distributed
 - Organisms editor as separate app
-- Have a visualizer with zoom as separate module
+- Have a visualizer with zoom as separate app
     - Ability to load organisms to the world
     - Save/load state
     - Ability to interact with a world by mouse (add/remove molecules/atoms, pause/play, get/set atoms info)
