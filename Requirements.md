@@ -1,3 +1,5 @@
+TODO: add sub requirements for every app
+
 ## Functional
 
 - 2D World
