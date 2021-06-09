@@ -1,7 +1,8 @@
 ## Functional
 
 - No central control
-- Ability to construct organisms in editor
+- Organisms editor
+- Ability to load organisms to the world
 - Have a visualizer with zoom as separate module
 - Have a terminal to control the process
 - Save/load state
