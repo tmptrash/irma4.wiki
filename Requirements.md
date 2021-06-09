@@ -1,6 +1,6 @@
 ## Functional
 
-- World
+- 2DWorld
 - Organisms editor as separate app
 - Have a visualizer with zoom as separate app
     - Ability to load organisms to the world
