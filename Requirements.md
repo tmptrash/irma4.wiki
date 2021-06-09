@@ -7,7 +7,7 @@
     - Ability to load organisms to the world
     - Save/load state
     - Ability to interact with a world by mouse (add/remove molecules/atoms, pause/play, get/set atoms info)
-- Have a terminal to control the process
+- Have a terminal to control the process as separate app
 - VM for 4 atom types
 
 ## Non functional
