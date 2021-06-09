@@ -1,6 +1,6 @@
 ## Functional
 
-- No central control
+- No central control. World should be totally distributed
 - Organisms editor
 - Ability to load organisms to the world
 - Have a visualizer with zoom as separate module
