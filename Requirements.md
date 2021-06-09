@@ -1,5 +1,6 @@
 ## Functional
 
+- World as separate module
 - No central control. World should be totally distributed
 - Organisms editor as separate module
 - Ability to load organisms to the world
