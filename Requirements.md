@@ -1,7 +1,6 @@
 ## Functional
 
 - World
-- No central control. World should be totally distributed
 - Organisms editor as separate app
 - Have a visualizer with zoom as separate app
     - Ability to load organisms to the world
@@ -14,6 +13,6 @@
 
 - Maximum possible speed
 - Huge amount of Green threads
-- Unlimited scalability to increase world size
+- Unlimited scalability to increase world size. No central control. World should be totally distributed
 - As simple/small as possible
 - Atoms should run very stable and without errors (stable VM)
