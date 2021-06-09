@@ -18,3 +18,4 @@ TODO: add sub requirements for every app
 - Unlimited scalability to increase world size. No central control. World should be totally distributed
 - As simple/small as possible
 - Atoms should run very stable and without errors (stable VM)
+- Should be stable. At least should save its state from time to time
