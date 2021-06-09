@@ -1,1 +1,1 @@
-irma4 should follow microservice architecture for world+VMs, terminal and visualizer. Every component should follow Event Based architecture inside. Applications should be connected through fast network connection.
+irma4 should follow microservice architecture for main apps: manager (world+VMs+network), terminal and visualizer. Each application inside should follow Event-Based architecture with event bus. Applications should be connected through a fast network connection.
