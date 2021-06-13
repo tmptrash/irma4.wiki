@@ -1,7 +1,7 @@
 ## Functional
 
 - Main application is a fast 2D World of atoms. No visualizer is required for it. It may work only in RAM. It should get simple command-line arguments to set minimal configuration.
-    - VM for 4 atom types
+    - VM for 4 atom types. It will work in pair with world. 
 - Organisms editor should be an independent application. Users should have the possibility to construct molecules or organisms by joining atoms by mouse. Change atoms type and parameters. Save them into the file for future loading to manager app.
     - Make LUCA cell
 - Visualizer as separate app
