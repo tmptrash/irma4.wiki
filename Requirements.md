@@ -6,7 +6,8 @@
 - Organisms editor should be an independent application. Users should have the possibility to construct molecules or organisms by joining atoms by mouse. Change atoms type and parameters. Save them into the file for future loading to manager app.
     - Make LUCA cell
 - Visualizer as separate app
-    - Fast zoom by mouse
+    - Zoom by mouse
+    - Horizontal/Vertical Scroll by mouse/keyboard
     - Ability to load organisms to the world
     - Save/load state
     - Ability to interact with a world by mouse (add/remove molecules/atoms, pause/play, get/set atoms info)
